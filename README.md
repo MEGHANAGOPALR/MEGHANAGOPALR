@@ -1,32 +1,76 @@
-# Meghana Gopal
+# Hi, I'm Meghana Gopal 👋
 
-**Data Science Engineering Student | Python Developer | AI/ML Enthusiast**
+### Data Science Student | Python Developer | AI/ML Enthusiast
 
-I'm a Data Science Engineering student passionate about building practical software solutions using Python, AI and machine learning. I enjoy exploring new technologies and developing projects that solve real-world problems.
+I'm a Computer Science Engineering (Data Science) student at New Horizon College of Engineering, Bengaluru, with a strong interest in Python development, Artificial Intelligence and building practical software applications.
 
-### About Me
-- 🎓 Data Science Engineering student at New Horizon College of Engineering.
-- 💻 Interested in Python, AI/ML and backend development.
-- 🌱 Exploring cloud technologies, APIs and software development.
-- 🚀 Enjoy building projects and learning through hands-on experience.
+- 🎓 B.E. in CSE (Data Science) — NHCE
+- 📊 CGPA: 9.16
+- 💻 Interested in Python, Machine Learning, Generative AI and Backend Development.
+- 🚀 Building AI-powered applications and data-driven solutions.
+- 🌱 Continuously exploring new technologies and development tools.
 
-### Technical Skills
+---
 
-**Languages:** Python, Java, SQL
+### 🛠️ Technical Skills
 
-**Frameworks:** Flask, FastAPI, Streamlit
+**Languages**
+`Python` `SQL` `Java` `C`
 
-**Technologies:** Machine Learning, REST APIs, Docker, Oracle
+**Data Science & Machine Learning**
+`Pandas` `Scikit-learn` `EDA` `Feature Engineering` `Deep Learning`
 
-**Tools:** Git, GitHub, VS Code, Jupyter Notebook
+**AI & Generative AI**
+`NLP` `Computer Vision` `OpenAI API` `Prompt Engineering` `Explainable AI`
 
-### Featured Projects
+**Frameworks & Development**
+`Flask` `FastAPI` `REST APIs` `Streamlit`
 
-- **ADHD NeuroScan** – Multimodal AI-based ADHD detection and cognitive assistance prototype.
-- **CineBook** – Movie ticket booking and management system using Oracle and REST APIs.
-- **AI LearnMate** – AI-powered learning assistant.
-- **Finny** – Personal finance tracking and visualization application.
+**Tools**
+`Git` `GitHub` `Jupyter Notebook` `Matplotlib` `Seaborn`
 
-### Connect With Me
+---
 
-- GitHub: [@MEGHANAGOPALR](https://github.com/MEGHANAGOPALR)
+### 🚀 Featured Projects
+
+**1. NOVA – Neural Observant Visual Assistant**
+- Developed a real-time AI visual assistant with object detection capabilities.
+- Integrated computer vision and speech interaction.
+- Implemented real-time environmental understanding.
+
+**2. AI LearnMate – Interactive Study Partner**
+- Built an AI-powered PDF assistant using Python and FastAPI.
+- Implemented semantic search and context-aware question answering.
+- Integrated NLP and OpenAI APIs.
+
+**3. Finny – AI-Powered Financial Dashboard**
+- Developed a financial analytics dashboard using Flask and JavaScript.
+- Implemented expense tracking and interactive visualizations.
+- Used Chart.js for spending insights.
+
+**4. ADHD NeuroScan AI**
+- Developing a multimodal AI system integrating MRI, EEG and clinical data.
+- Working on ADHD classification, explainable AI and personalized cognitive assistance.
+- Research-based project with an IEEE research paper.
+
+---
+
+### 📜 Certifications
+
+- SAP Certified – SAP Generative AI Developer
+- MongoDB Skillathon – 5 Skill Badges
+- Python for Data Analytics
+- Introduction to Database Systems
+- Generative AI Landscape
+
+---
+
+### 🤝 Connect With Me
+
+- **GitHub:** [MEGHANAGOPALR](https://github.com/MEGHANAGOPALR)
+- **LinkedIn:** [Meghana Gopal](https://linkedin.com/in/meghanagopal)
+- **Email:** meghanagopalr@gmail.com
+
+---
+
+*Building, learning and experimenting with technology.*
