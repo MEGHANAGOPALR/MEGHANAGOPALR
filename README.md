@@ -1,34 +1,32 @@
-<div align="center">
+# Meghana Gopal
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=180&text=MEGHANA%20GOPAL&fontSize=42&fontColor=ffffff&animation=twinkling&color=0:0f172a,100:1e40af&fontAlignY=50" width="100%"/>
+**Data Science Engineering Student | Python Developer | AI/ML Enthusiast**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=7DD3FC&center=true&vCenter=true&width=700&lines=AI-powered+learning+assistant;Full-stack+web+applications;Python+%7C+Flask+%7C+JavaScript;AI+%7C+Data+Visualization+%7C+WebSocket" alt="Typing SVG"/>
+I'm a Data Science Engineering student passionate about building practical software solutions using Python, AI and machine learning. I enjoy exploring new technologies and developing projects that solve real-world problems.
 
-<br/>
+### About Me
+- 🎓 Data Science Engineering student at New Horizon College of Engineering.
+- 💻 Interested in Python, AI/ML and backend development.
+- 🌱 Exploring cloud technologies, APIs and software development.
+- 🚀 Enjoy building projects and learning through hands-on experience.
 
-</div>
+### Technical Skills
 
-## Who I Am
+**Languages:** Python, Java, SQL
 
-```ts
-const meghana = {
-  title: "AI & Full-Stack Developer",
+**Frameworks:** Flask, FastAPI, Streamlit
 
-  stack: [
-    "Python",
-    "Flask",
-    "HTML",
-    "CSS",
-    "JavaScript",
-    "SQLite",
-    "Docker",
-    "Google Gemini API",
-    "Chart.js"
-  ],
+**Technologies:** Machine Learning, REST APIs, Docker, Oracle
 
-  launchedProjects: [
-    "AI Learning Assistant",
-    "Finny"
-  ]
-};
-remove rhe contribuitons part
+**Tools:** Git, GitHub, VS Code, Jupyter Notebook
+
+### Featured Projects
+
+- **ADHD NeuroScan** – Multimodal AI-based ADHD detection and cognitive assistance prototype.
+- **CineBook** – Movie ticket booking and management system using Oracle and REST APIs.
+- **AI LearnMate** – AI-powered learning assistant.
+- **Finny** – Personal finance tracking and visualization application.
+
+### Connect With Me
+
+- GitHub: [@MEGHANAGOPALR](https://github.com/MEGHANAGOPALR)
